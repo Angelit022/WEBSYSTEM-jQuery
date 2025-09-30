@@ -1,0 +1,218 @@
+body {
+    background-image: url(images/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-attachment: fixed;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;  
+    margin: 0;          
+    overflow: auto;   
+}
+.container {
+    width: 200px;
+    min-height: 240px;
+    margin:100px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    backdrop-filter: blur(12px);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.468); 
+}
+.container.register {
+    min-height: 353px;
+}
+.container h2{
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 30px;
+    font-size: 25px;
+}
+.container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.input-group input {
+    width: 100%;            
+    border: none;           
+    outline: none;
+    padding: 4px;
+    font-size: 14px;
+    background: transparent; 
+    color: black;         
+    box-shadow: none;
+}
+.container button {
+    width: 60%;
+    padding: 7px;
+    background: linear-gradient(90deg,rgb(12, 4, 150) 0%, rgba(0, 212, 255, 1) 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    display: block;
+    margin: 15px auto;
+    transition: all 0.4s ease-in-out;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.container button:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.511);
+}
+p {
+    text-align: center;
+    margin-top: 30px;
+    color: white;
+    font-size: x-small;
+}
+p a {
+    color: rgb(124, 156, 249);
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 1s ease;
+}
+p a:hover {
+    text-decoration: underline;
+    color: #0cffef;
+}
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.594); 
+    border-radius: 5px;
+    padding: 5px 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.511);
+}
+.input-group i {
+    margin-right: 8px;
+    color: rgb(75, 68, 212);
+    font-size: 18px;
+}
+.input-group input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 4px;
+    font-size: 14px;
+    background: transparent;
+    box-shadow: none;
+}
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    font-size: x-small;
+    margin-top: 10px;
+}
+.remember-forgot label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    color: white;
+    transition: color 0.3s ease;
+}
+.remember-forgot label:hover {
+    color: #0cffef;  
+}
+.remember-forgot input[type="checkbox"] {
+    margin: 0; 
+    cursor: pointer;
+}
+.remember-forgot a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.remember-forgot a:hover {
+    text-decoration: underline;
+    color: #0cffef;
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        width: 220px;   
+        padding: 30px;
+        height: 270px; 
+    }
+    .container h2 {
+        font-size: 20px;
+        margin-top: auto;
+    }
+    .input-group input {
+        font-size: 12px;
+        padding: 2px;
+    }
+}
+
+@media screen and (min-width: 481px) and (max-width: 768px) {
+    .container {
+        width: 220px;
+        padding: 40px;
+    }
+    .container h2 {
+        font-size: 22px;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+    .container {
+        width: 220px;
+        padding: 40px;
+    }
+    .container h2 {
+        font-size: 24px;
+    }
+}
+
+@media screen and (min-width: 1201px) {
+    .container {
+        width: 220px;
+    }
+    .container h2 {
+        font-size: 26px;
+    }
+}
+
+/* jQuery Validation error styles */
+label.error,
+small.error,
+small.error-text {
+    display: block;
+    color: #dc3545; /* red */
+    font-size: 11px; /* small */
+    line-height: 1.2;
+    margin: -10px 0 -2px 0;
+    font-weight: 50;
+}
+
+/* input-group state outlines for feedback */
+.input-group.invalid {
+    outline: 1px solid #dc3545;
+    outline-offset: 0;
+}
+
+.input-group.valid {
+    outline: 1px solid #28a745;
+    outline-offset: 0;
+}
+
+.container.register .input-group input,
+.container.register .input-group input:focus {
+    background: transparent !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+}
+.container.register .input-group input:-webkit-autofill,
+.container.register .input-group input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0px 1000px rgba(0,0,0,0) inset !important;
+    box-shadow: 0 0 0px 1000px rgba(0,0,0,0) inset !important;
+    -webkit-text-fill-color: black !important;
+    transition: background-color 9999s ease-in-out 0s;
+}
+
