@@ -1,0 +1,12 @@
+{
+    "admin": {
+        "password": "12345",
+        "email": "admin@example.com",
+        "phone": "1234567890"
+    },
+    "Bata": {
+        "password": "bata0021",
+        "email": "angelitogonzales0021@gmail.com",
+        "phone": "09466161074"
+    }
+}

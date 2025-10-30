@@ -1,48 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Strawhat Pirate</title>
-  <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Pixelify+Sans:wght@400..700&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="lanPagestyles.css">
-  <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
-</head>
-<body>
-
-<nav>
-  <div class="logo">
-    <img src="images/logo.png" alt="Strawhat Pirates Logo">
-  </div>
-  <ul class="nav-links">
-    <li class="nav-item">
-      <a class="nav-link active" aria-current="page" href="#home">HOME</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="#crew">Crew</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="#ship">Ships</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="#adventures">Adventures</a>
-    </li>
-  </ul>
-<div class="nav-button">
-  <a href="https://www.opfanpage.com/" class="button">
-    <i class="bi bi-person-fill-add me-2"></i>
-    Join Us
-  </a>
-</div>
-
-</nav>
-
- <section class="home" id="home">
+<section class="home" id="home">
   <div id="welcomeBanner" style="position:absolute; top:80px; left:50%; transform:translateX(-50%); background:rgba(255,255,255,0.85); padding:6px 10px; border-radius:8px; font-weight:600; color:#d63384;">
     Welcome!
   </div>
@@ -51,86 +8,86 @@
     Led by Monkey D. Luffy, the Strawhat Pirates are a fearless crew sailing the Grand Line in search of the legendary One Piece. 
     More than treasure, their journey is about chasing dreams, building unbreakable bonds, and fighting for true freedom on the open seas.
   </p>
- <a href="#crew" class="button">
-  <i class="bi bi-arrow-down-circle-fill me-2"></i>
-  Meet the Crew
-</a>
+  <a href="#crew" class="button">
+    <i class="bi bi-arrow-down-circle-fill me-2"></i>
+    Meet the Crew
+  </a>
 </section>
 
-  <section class="crew" id="crew">
-    <h1>Strawhat Crew </h1>
-<div class="crew-container">
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/luffy.png" alt="Luffy" class="character" title="Captain">
+<section class="crew" id="crew">
+  <h1>Strawhat Crew </h1>
+  <div class="crew-container">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/luffy.png" alt="Luffy" class="character" title="Captain">
+      </div>
+      <p>Monkey D. Luffy</p>
     </div>
-    <p>Monkey D. Luffy</p>
-  </div>
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/zoro.png" alt="Zoro" class="character" title="Swordsman">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/zoro.png" alt="Zoro" class="character" title="Swordsman">
+      </div>
+      <p>Roronoa Zoro</p>
     </div>
-    <p>Roronoa Zoro</p>
-  </div>
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/nami.png" alt="Nami" class="character" title="Navigator">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/nami.png" alt="Nami" class="character" title="Navigator">
+      </div>
+      <p>Nami</p>
     </div>
-    <p>Nami</p>
-  </div>
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/usop.png" alt="Usopp" class="character" title="Sniper">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/usop.png" alt="Usopp" class="character" title="Sniper">
+      </div>
+      <p>Usopp</p>
     </div>
-    <p>Usopp</p>
-  </div>
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/sanji.png" alt="Sanji" class="character" title="Cook">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/sanji.png" alt="Sanji" class="character" title="Cook">
+      </div>
+      <p>Vinsmoke Sanji</p>
     </div>
-    <p>Vinsmoke Sanji</p>
-  </div>
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/choper.png" alt="Chopper" class="character" title="Doctor">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/choper.png" alt="Chopper" class="character" title="Doctor">
+      </div>
+      <p>Tony Tony Chopper</p>
     </div>
-    <p>Tony Tony Chopper</p>
-  </div>
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/robin.png" alt="Robin" class="character" title="Archaeologist">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/robin.png" alt="Robin" class="character" title="Archaeologist">
+      </div>
+      <p>Nico Robin</p>
     </div>
-    <p>Nico Robin</p>
-  </div>
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/franky.png" alt="Franky" class="character" title="Shipwright">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/franky.png" alt="Franky" class="character" title="Shipwright">
+      </div>
+      <p>Franky</p>
     </div>
-    <p>Franky</p>
-  </div>
-  <div class="crew-member">
-    <div class="bg-frame">
-      <img src="images/bgnato.png" alt="Background Frame" class="frame">
-      <img src="images/brook.png" alt="Brook" class="character" title="Musician">
+    <div class="crew-member">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/brook.png" alt="Brook" class="character" title="Musician">
+      </div>
+      <p>Brook</p>
     </div>
-    <p>Brook</p>
-  </div>
-  <div class="crew-member" id="Jinbe">
-    <div class="bg-frame" >
-      <img src="images/bgnato.png" alt="Background Frame" class="frame" >
-      <img src="images/jinbe.png" alt="Jinbe" class="character" title="Helmsman">
+    <div class="crew-member" id="Jinbe">
+      <div class="bg-frame">
+        <img src="images/bgnato.png" alt="Background Frame" class="frame">
+        <img src="images/jinbe.png" alt="Jinbe" class="character" title="Helmsman">
+      </div>
+      <p>Jimbei</p>
     </div>
-    <p>Jimbei</p>
-  </div>
-</div>    
+  </div>    
 </section>
 
 <section class="ship" id="ship">
@@ -141,7 +98,7 @@
         <h3>Going Merry</h3>
         <p>
           The Going Merry was the first ship of the Straw Hat Pirates, a caravel gifted by Kaya after the crew helped her. 
-          With her sheep-shaped figurehead and white sails carrying thse Jolly Roger, she became more than just a vessel, she was family. 
+          With her sheep-shaped figurehead and white sails carrying the Jolly Roger, she became more than just a vessel, she was family. 
           The Merry carried the crew from the East Blue to the Grand Line, through adventures in Alabasta, Skypiea, and Enies Lobby. 
           After enduring years of damage, she was given a Viking-style funeral at sea, remembered forever as one of their nakama.
         </p>
@@ -171,7 +128,6 @@
   <h2>Top 10 Arcs</h2>
   <div class="container my-4">
     <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3">
-
       <div class="col">
         <div class="card h-100">
           <img src="images/MarinefordWarArc.jpg" class="arc-poster card-img-top" alt="Marineford Arc">
@@ -180,7 +136,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/EnniesLobbyArc.webp" class="arc-poster card-img-top" alt="Enies Lobby Arc">
@@ -189,7 +144,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/WanoCountryArc.jpg" class="arc-poster card-img-top" alt="Wano Country Arc">
@@ -198,7 +152,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/DressrosaArc.jpg" class="arc-poster card-img-top" alt="Dressrosa Arc">
@@ -207,7 +160,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/wholecake.avif" class="arc-poster card-img-top" alt="Whole Cake Island Arc">
@@ -216,7 +168,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/impeldownarc.jpg" class="arc-poster card-img-top" alt="Impel Down Arc">
@@ -225,7 +176,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/ArlongParkArc.jpg" class="arc-poster card-img-top" alt="Arlong Park Arc">
@@ -234,7 +184,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/water7arc.webp" class="arc-poster card-img-top" alt="Water 7 Arc">
@@ -243,7 +192,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/EggHeadArc.webp" class="arc-poster card-img-top" alt="Egghead Arc">
@@ -252,7 +200,6 @@
           </div>
         </div>
       </div>
-
       <div class="col">
         <div class="card h-100">
           <img src="images/AlabastaArc.jpg" class="arc-poster card-img-top" alt="Alabasta Arc">
@@ -264,21 +211,3 @@
     </div>
   </div>
 </section>
-
-  <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    $(function(){
-      var user = sessionStorage.getItem('authUser');
-      if(!user){
-        window.location.replace('index.html');
-        return;
-      }
-      var $banner = $('#welcomeBanner');
-      $banner.hide().text('Welcome, ' + user + '!').fadeIn(200);
-      setTimeout(function(){
-        $banner.fadeOut(600);
-      }, 5000); 
-    });
-  </script>
-</body>
-</html>
